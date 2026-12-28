@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fundoy — Offline-First Personal Finance App by doyy creative</title>
+  <meta name="description" content="Fundoy by doyy creative is a modern offline-first personal finance mobile app (Android &amp; iOS) featuring Bento UI, 9 interactive analytics charts, on-device receipt OCR, and optional private Google Drive appDataFolder sync." />
+  <meta property="og:title" content="Fundoy — Personal Finance Management App by doyy creative" />
+  <meta property="og:description" content="Track wallets, budgets, debts, split bills, and 9 financial analytics charts offline-first with optional private Google Drive appDataFolder backup." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="../../assets/img/fundoy-icon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../../assets/css/styles.css" />
+  <script src="../../assets/js/site-config.js"></script>
+  <script src="../../assets/js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="../../">
+        <img src="../../assets/img/doyy-logo.svg" alt="doyy creative logo" />
+        <span>doyy creative</span>
+      </a>
+      <nav class="nav-links" data-nav-links aria-label="Main navigation">
+        <a href="../../" data-en="Home" data-id="Beranda">Home</a>
+        <a href="./" aria-current="page">Fundoy</a>
+        <a href="../barberpos/">BarberPOS</a>
+        <a href="./privacy/" data-en="Fundoy Privacy" data-id="Privasi Fundoy">Fundoy Privacy</a>
+        <a href="../../support/" data-en="Support" data-id="Bantuan">Support</a>
+      </nav>
+      <div class="nav-actions">
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn active" data-lang-btn="en">EN</button>
+          <button type="button" class="lang-btn" data-lang-btn="id">ID</button>
+        </div>
+        <button type="button" class="icon-btn" data-theme-toggle aria-label="Toggle color theme"></button>
+        <button type="button" class="icon-btn mobile-menu-btn" data-mobile-menu aria-expanded="false" aria-label="Toggle navigation menu">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <nav class="breadcrumbs" aria-label="Breadcrumb">
+            <a href="../../" data-en="doyy creative" data-id="doyy creative">doyy creative</a>
+            <span>/</span>
+            <span>Fundoy</span>
+          </nav>
+
+          <div class="app-identity" style="margin-bottom: 18px;">
+            <img class="app-icon" src="../../assets/img/fundoy-icon.svg" alt="Fundoy app icon" />
+            <div>
+              <span class="badge badge-emerald" data-en="Official Application Home · Android &amp; iOS" data-id="Halaman Resmi Aplikasi · Android &amp; iOS">Official Application Home · Android &amp; iOS</span>
+              <div style="margin-top: 6px; font-size: 0.84rem; color: var(--text-muted);">
+                Package ID: <span class="code-chip">com.fundoy.fundoy</span>
+              </div>
+            </div>
+          </div>
+
+          <h1>
+            <span data-en="Personal finance with " data-id="Keuangan pribadi dengan ">Personal finance with </span><span class="gradient-text" data-en="Bento clarity &amp; private sync." data-id="Bento UI &amp; sinkronisasi privat.">Bento clarity &amp; private sync.</span>
+          </h1>
+
+          <p class="hero-lead" data-en="Fundoy is an offline-first personal finance application by doyy creative. Record expenses in under 5 seconds, scan receipts on-device, analyze cashflow across 9 interactive charts, and optionally back up privately to your own Google Drive appDataFolder." data-id="Fundoy adalah aplikasi manajemen keuangan pribadi offline-first dari doyy creative. Catat transaksi kurang dari 5 detik, scan struk langsung di perangkat, pantau 9 grafik analisa keuangan, dan sinkronkan secara privat ke Google Drive appDataFolder milik Anda.">
+            Fundoy is an offline-first personal finance application by doyy creative. Record expenses in under 5 seconds, scan receipts on-device, analyze cashflow across 9 interactive charts, and optionally back up privately to your own Google Drive appDataFolder.
+          </p>
+
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#google-drive-sync" data-en="How Google Drive Sync Works" data-id="Cara Kerja Sinkronisasi Drive">How Google Drive Sync Works</a>
+            <a class="btn btn-secondary" href="./privacy/" data-en="Privacy Policy" data-id="Kebijakan Privasi">Privacy Policy</a>
+            <a class="btn btn-ghost" href="./terms/" data-en="Terms of Service" data-id="Ketentuan Layanan">Terms of Service</a>
+          </div>
+        </div>
+
+        <!-- Interactive Bento Preview -->
+        <div>
+          <div class="phone-frame" aria-label="Fundoy Dashboard Interactive Preview">
+            <div class="phone-topbar">
+              <div class="phone-app-label">
+                <img src="../../assets/img/fundoy-icon.svg" alt="Fundoy icon" />
+                <span>Fundoy Dashboard</span>
+              </div>
+              <button type="button" class="privacy-toggle-btn" data-privacy-preview-toggle>
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7-11-7-11-7z"/><circle cx="12" cy="12" r="3"/></svg>
+                <span data-privacy-label data-en="Privacy Mode" data-id="Mode Privasi">Privacy Mode</span>
+              </button>
+            </div>
+            <div class="mock-bento">
+              <div class="mock-tile full hero-tile">
+                <div class="mock-label" data-en="Total Net Worth" data-id="Total Saldo Bersih">Total Net Worth</div>
+                <div class="mock-value" data-sensitive-value="Rp 24.850.000">Rp 24.850.000</div>
+                <div class="mock-delta">▲ +12.4% · <span data-en="On-Track Pace" data-id="Sesuai Target">On-Track Pace</span></div>
+              </div>
+              <div class="mock-tile">
+                <div class="mock-label" data-en="Safe-to-Spend" data-id="Aman / Hari">Safe-to-Spend</div>
+                <div class="mock-value-sm" style="color: var(--emerald);" data-sensitive-value="Rp 185.000">Rp 185.000</div>
+                <div class="mock-bar"><div class="mock-bar-fill" style="width: 72%;"></div></div>
+              </div>
+              <div class="mock-tile">
+                <div class="mock-label" data-en="No-Spend Streak" data-id="Streak Hemat">No-Spend Streak</div>
+                <div class="mock-value-sm" style="color: var(--amber);">6 <span data-en="Days" data-id="Hari">Days</span></div>
+                <div class="mock-bar"><div class="mock-bar-fill" style="width: 82%;"></div></div>
+              </div>
+              <div class="mock-tile full">
+                <div class="mock-sync-row">
+                  <span style="font-weight: 600;" data-en="SQLite Local + Encrypted Backup" data-id="SQLite Lokal + Backup Privat">SQLite Local + Encrypted Backup</span>
+                  <span class="badge badge-emerald" style="padding: 2px 8px; font-size: 0.72rem;" data-en="Synced" data-id="Tersinkron">Synced</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Features Bento Grid -->
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-header">
+          <span class="badge badge-accent" data-en="Key Capabilities" data-id="Fitur Utama">Key Capabilities</span>
+          <h2 data-en="Everything you need to understand your money" data-id="Semua yang Anda butuhkan untuk memahami keuangan Anda">Everything you need to understand your money</h2>
+          <p data-en="Crafted in Light &amp; OLED Dark Mode for speed, clarity, and total data ownership." data-id="Dirancang dengan Light &amp; OLED Dark Mode untuk kecepatan, kejelasan visual, dan kendali penuh atas data.">
+            Crafted in Light &amp; OLED Dark Mode for speed, clarity, and total data ownership.
+          </p>
+        </div>
+
+        <div class="bento-grid">
+          <div class="card col-4">
+            <div class="card-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+            </div>
+            <h3 data-en="Modern Bento Dashboard" data-id="Dashboard Bento Modern">Modern Bento Dashboard</h3>
+            <p data-en="See Total Net Balance, daily Safe-to-Spend, Financial Health Score, Budget Ideal Pace, Spending Heatmap, and one-tap Privacy Mode in one glance." data-id="Lihat Total Saldo Bersih, Safe-to-Spend harian, Skor Kesehatan Keuangan, ideal pace budget, Spending Heatmap, dan Mode Privasi dalam satu ketukan.">
+              See Total Net Balance, daily Safe-to-Spend, Financial Health Score, Budget Ideal Pace, Spending Heatmap, and one-tap Privacy Mode in one glance.
+            </p>
+          </div>
+
+          <div class="card col-4">
+            <div class="card-icon emerald">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7V4h3M20 7V4h-3M4 17v3h3M20 17v3h-3"/><path d="M8 12h8"/></svg>
+            </div>
+            <h3 data-en="Quick Entry &amp; On-Device OCR" data-id="Quick Entry &amp; OCR Struk di Perangkat">Quick Entry &amp; On-Device OCR</h3>
+            <p data-en="Log expenses, income, or wallet transfers in under 5 seconds using the built-in calculator keypad, or scan receipts locally with ML Kit OCR—zero image upload to our servers." data-id="Catat pengeluaran, pemasukan, atau transfer kurang dari 5 detik dengan kalkulator bawaan, atau scan struk belanja secara lokal via ML Kit OCR tanpa unggah foto ke server.">
+              Log expenses, income, or wallet transfers in under 5 seconds using the built-in calculator keypad, or scan receipts locally with ML Kit OCR—zero image upload to our servers.
+            </p>
+          </div>
+
+          <div class="card col-4">
+            <div class="card-icon sky">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg>
+            </div>
+            <h3 data-en="9 Interactive Finance Charts" data-id="9 Grafik Analisa Keuangan">9 Interactive Finance Charts</h3>
+            <p data-en="Category Donut, 6-Month Spline Cashflow, Monthly Net Savings Bar, Calendar Heatmap, Budget Pacing Bullet, Cashflow Sankey, 5-Pillar Health Radar, Net Worth Growth, and Top Merchants." data-id="Donut Kategori, Tren Cashflow 6 Bulan, Bar Tabungan Bulanan, Calendar Heatmap, Budget Bullet, Diagram Sankey Cashflow, Radar 5 Pilar, Pertumbuhan Net Worth, dan Top Merchant.">
+              Category Donut, 6-Month Spline Cashflow, Monthly Net Savings Bar, Calendar Heatmap, Budget Pacing Bullet, Cashflow Sankey, 5-Pillar Health Radar, Net Worth Growth, and Top Merchants.
+            </p>
+          </div>
+
+          <div class="card col-4">
+            <div class="card-icon amber">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <h3 data-en="Debts, Receivables &amp; Split Bill" data-id="Utang, Piutang &amp; Split Bill">Debts, Receivables &amp; Split Bill</h3>
+            <p data-en="Track partial repayments and due dates, copy polite reminder messages for WhatsApp, and calculate group split bills with tax, service charge, and discounts." data-id="Catat cicilan utang/piutang dan jatuh tempo, salin pengingat sopan ke WhatsApp, serta hitung patungan Split Bill lengkap dengan pajak, servis, dan diskon.">
+              Track partial repayments and due dates, copy polite reminder messages for WhatsApp, and calculate group split bills with tax, service charge, and discounts.
+            </p>
+          </div>
+
+          <div class="card col-4">
+            <div class="card-icon rose">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M8 13h8M8 17h5"/></svg>
+            </div>
+            <h3 data-en="PDF, CSV &amp; JSON Export" data-id="Ekspor PDF, CSV &amp; Backup JSON">PDF, CSV &amp; JSON Export</h3>
+            <p data-en="Generate monthly Bento-styled PDF reports, export spreadsheets to CSV for Excel/Google Sheets, or create offline JSON backups anytime—even after trial ends." data-id="Buat laporan PDF bulanan bergaya Bento, ekspor CSV untuk Excel/Google Sheets, atau cadangkan JSON lokal offline kapan saja—bahkan setelah masa trial selesai.">
+              Generate monthly Bento-styled PDF reports, export spreadsheets to CSV for Excel/Google Sheets, or create offline JSON backups anytime—even after trial ends.
+            </p>
+          </div>
+
+          <div class="card col-4">
+            <div class="card-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg>
+            </div>
+            <h3 data-en="Native Home Screen Widgets" data-id="Widget Layar Utama Native">Native Home Screen Widgets</h3>
+            <p data-en="Native Android &amp; iOS WidgetKit Bento widgets display your Net Balance, Safe-to-Spend, Remaining Budget, and a one-tap + button opening Quick Add directly." data-id="Widget native Android &amp; iOS WidgetKit menampilkan Total Saldo, Safe-to-Spend, Sisa Budget, dan tombol + yang langsung membuka Quick Add.">
+              Native Android &amp; iOS WidgetKit Bento widgets display your Net Balance, Safe-to-Spend, Remaining Budget, and a one-tap + button opening Quick Add directly.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Google OAuth / Drive Transparency Section (Crucial for Google OAuth Production Verification) -->
+    <section class="section-tight" id="google-drive-sync">
+      <div class="container">
+        <div class="card">
+          <span class="badge badge-emerald" data-en="Google Drive Sync Transparency" data-id="Transparansi Sinkronisasi Google Drive">Google Drive Sync Transparency</span>
+          <h2 style="margin: 14px 0 10px;" data-en="Why Fundoy Requests Google Drive Access" data-id="Mengapa Fundoy Meminta Akses Google Drive">Why Fundoy Requests Google Drive Access</h2>
+          <p style="color: var(--text-secondary); max-width: 76ch; margin-bottom: 22px;" data-en="Fundoy is offline-first and does not operate a centralized financial database server. When you optionally sign in with Google to back up or sync your finances across your own devices, Fundoy requests only a single, narrowly scoped permission:" data-id="Fundoy bersifat offline-first dan tidak menyimpan data keuangan Anda di server terpusat milik developer. Saat Anda memilih masuk dengan Google untuk backup atau sinkronisasi antar perangkat Anda sendiri, Fundoy hanya meminta satu izin terbatas:">
+            Fundoy is offline-first and does not operate a centralized financial database server. When you optionally sign in with Google to back up or sync your finances across your own devices, Fundoy requests only a single, narrowly scoped permission:
+          </p>
+
+          <div class="bento-grid">
+            <div class="card card-compact card-muted col-6">
+              <h3 style="font-size: 1rem;" data-en="Requested OAuth Scope" data-id="Scope OAuth yang Diminta">Requested OAuth Scope</h3>
+              <p style="margin: 8px 0 10px;"><span class="code-chip">https://www.googleapis.com/auth/drive.appdata</span></p>
+              <p style="font-size: 0.9rem;" data-en="Used exclusively to read and write a single JSON snapshot (fundoy_finance_sync_v1.json) inside your hidden Google Drive App Data folder using Last-Write-Wins (LWW) conflict resolution." data-id="Digunakan secara eksklusif untuk membaca dan menulis satu file JSON sinkronisasi (fundoy_finance_sync_v1.json) di dalam folder tersembunyi App Data Google Drive Anda menggunakan resolusi konflik Last-Write-Wins (LWW).">
+                Used exclusively to read and write a single JSON snapshot (<code>fundoy_finance_sync_v1.json</code>) inside your hidden Google Drive App Data folder using Last-Write-Wins (LWW) conflict resolution.
+              </p>
+            </div>
+
+            <div class="card card-compact card-muted col-6">
+              <h3 style="font-size: 1rem;" data-en="Strict Privacy Guarantees" data-id="Jaminan Privasi Ketat">Strict Privacy Guarantees</h3>
+              <ul style="margin: 8px 0 0; padding-left: 18px; color: var(--text-secondary); font-size: 0.9rem;">
+                <li data-en="Fundoy cannot view, modify, or delete any other files in your Google Drive." data-id="Fundoy tidak dapat melihat, mengubah, atau menghapus file Google Drive Anda yang lain.">Fundoy cannot view, modify, or delete any other files in your Google Drive.</li>
+                <li data-en="doyy creative has zero access to your Google Drive data—it stays in your Google account." data-id="doyy creative tidak memiliki akses ke data Google Drive Anda—data tetap di akun Google Anda.">doyy creative has zero access to your Google Drive data—it stays in your Google account.</li>
+                <li data-en="Adheres strictly to the Google API Services User Data Policy (Limited Use)." data-id="Mematuhi Google API Services User Data Policy (termasuk Limited Use).">Adheres strictly to the Google API Services User Data Policy (Limited Use).</li>
+              </ul>
+            </div>
+          </div>
+
+          <div style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px;">
+            <a class="btn btn-primary btn-sm" href="./privacy/" data-en="Read Full Fundoy Privacy Policy" data-id="Baca Kebijakan Privasi Lengkap Fundoy">Read Full Fundoy Privacy Policy</a>
+            <a class="btn btn-secondary btn-sm" href="./terms/" data-en="Read Terms of Service" data-id="Baca Ketentuan Layanan">Read Terms of Service</a>
+            <a class="btn btn-secondary btn-sm" href="./data-deletion/" data-en="Data &amp; Account Deletion Guide" data-id="Panduan Penghapusan Data">Data &amp; Account Deletion Guide</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Transparent Licensing -->
+    <section class="section" id="pricing">
+      <div class="container">
+        <div class="bento-grid">
+          <div class="card col-7">
+            <span class="badge badge-amber" data-en="Simple One-Time License" data-id="Lisensi Beli Putus Sederhana">Simple One-Time License</span>
+            <h2 style="margin: 14px 0 10px;" data-en="7-Day Free Trial, then Rp 50.000 Lifetime" data-id="Gratis Trial 7 Hari, lalu Rp 50.000 Selamanya">7-Day Free Trial, then Rp 50.000 Lifetime</h2>
+            <p style="color: var(--text-secondary); margin-bottom: 18px;" data-en="Try every feature of Fundoy free for 7 days. No subscription fatigue, no intrusive ads, and no locked-in data—even if your trial expires before you activate, your records stay safe and exportable." data-id="Coba seluruh fitur Fundoy gratis selama 7 hari. Tanpa biaya langganan bulanan, tanpa iklan mengganggu, dan data tidak pernah disandera—bahkan setelah masa trial berakhir, catatan Anda tetap aman dan bisa diekspor.">
+              Try every feature of Fundoy free for 7 days. No subscription fatigue, no intrusive ads, and no locked-in data—even if your trial expires before you activate, your records stay safe and exportable.
+            </p>
+            <div style="display: flex; flex-wrap: wrap; gap: 10px;">
+              <a class="btn btn-primary btn-sm" data-cfg-wa data-cfg-wa-msg="Halo doyy creative, saya ingin membeli lisensi Fundoy Pro (Rp 50.000)." href="https://wa.me/6281200000000" target="_blank" rel="noopener noreferrer" data-en="Order License via WhatsApp" data-id="Pesan Lisensi via WhatsApp">Order License via WhatsApp</a>
+              <a class="btn btn-secondary btn-sm" href="../../support/" data-en="Licensing Support" data-id="Bantuan Lisensi">Licensing Support</a>
+            </div>
+          </div>
+
+          <div class="card card-muted col-5">
+            <h3 style="margin-bottom: 12px;" data-en="Technical Summary" data-id="Ringkasan Teknis">Technical Summary</h3>
+            <ul style="list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 10px; font-size: 0.92rem; color: var(--text-secondary);">
+              <li><strong style="color: var(--text-primary);">Publisher:</strong> doyy creative</li>
+              <li><strong style="color: var(--text-primary);">Package / Bundle ID:</strong> <span class="code-chip">com.fundoy.fundoy</span></li>
+              <li><strong style="color: var(--text-primary);">Platforms:</strong> Android 7.0+ (API 24) &amp; iOS</li>
+              <li><strong style="color: var(--text-primary);">Storage:</strong> Local SQLite + Optional Google Drive <code>appDataFolder</code></li>
+              <li><strong style="color: var(--text-primary);">Support:</strong> <a data-cfg-email="support" href="mailto:support@doyycreative.com">support@doyycreative.com</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="border-top: none; padding-top: 0;">
+        <span>&copy; <span data-cfg-year>2026</span> doyy creative · Fundoy.</span>
+        <div class="footer-legal-links">
+          <a href="../../" data-en="doyy creative Home" data-id="Beranda doyy creative">doyy creative Home</a>
+          <a href="./privacy/" data-en="Fundoy Privacy Policy" data-id="Kebijakan Privasi Fundoy">Fundoy Privacy Policy</a>
+          <a href="./terms/" data-en="Fundoy Terms of Service" data-id="Ketentuan Layanan Fundoy">Fundoy Terms of Service</a>
+          <a href="./data-deletion/" data-en="Data Deletion" data-id="Hapus Data">Data Deletion</a>
+          <a href="../../support/" data-en="Support" data-id="Bantuan">Support</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

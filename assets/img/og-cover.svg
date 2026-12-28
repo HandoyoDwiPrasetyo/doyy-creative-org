@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090B0E"/>
+      <stop offset="100%" stop-color="#141926"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(260 150) rotate(35) scale(520 380)">
+      <stop stop-color="#6366F1" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#6366F1" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(960 500) rotate(-25) scale(460 320)">
+      <stop stop-color="#10B981" stop-opacity="0.24"/>
+      <stop offset="1" stop-color="#10B981" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="mark" x1="90" y1="120" x2="164" y2="194" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4F46E5"/>
+      <stop offset="100%" stop-color="#0EA5E9"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#glow1)"/>
+  <rect width="1200" height="630" fill="url(#glow2)"/>
+  <rect x="88" y="118" width="76" height="76" rx="20" fill="url(#mark)"/>
+  <path d="M111 138H125C134.5 138 142 145.6 142 156C142 166.4 134.5 174 125 174H111V138Z" stroke="#FFFFFF" stroke-width="6" stroke-linejoin="round"/>
+  <circle cx="124" cy="156" r="5.5" fill="#34D399"/>
+  <text x="188" y="168" fill="#F8FAFC" font-family="Inter, Segoe UI, sans-serif" font-size="40" font-weight="700" letter-spacing="-0.02em">doyy creative</text>
+  <text x="88" y="290" fill="#FFFFFF" font-family="Inter, Segoe UI, sans-serif" font-size="62" font-weight="800" letter-spacing="-0.03em">Privacy-First Mobile Apps</text>
+  <text x="88" y="366" fill="#94A3B8" font-family="Inter, Segoe UI, sans-serif" font-size="32" font-weight="500">Crafting offline-first software for finance &amp; modern businesses.</text>
+  <rect x="88" y="438" width="236" height="68" rx="18" fill="#14171D" stroke="#283044" stroke-width="2"/>
+  <circle cx="124" cy="472" r="12" fill="#6366F1"/>
+  <text x="150" y="480" fill="#F8FAFC" font-family="Inter, Segoe UI, sans-serif" font-size="24" font-weight="700">Fundoy</text>
+  <rect x="348" y="438" width="278" height="68" rx="18" fill="#14171D" stroke="#283044" stroke-width="2"/>
+  <circle cx="384" cy="472" r="12" fill="#F59E0B"/>
+  <text x="410" y="480" fill="#F8FAFC" font-family="Inter, Segoe UI, sans-serif" font-size="24" font-weight="700">BarberPOS</text>
+</svg>

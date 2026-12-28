@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Account &amp; Data Deletion — Fundoy by doyy creative</title>
+  <meta name="description" content="Step-by-step guide to deleting local data, revoking Google Drive appDataFolder access, removing hidden cloud backups, and deleting license activation metadata for Fundoy (com.fundoy.fundoy)." />
+  <link rel="icon" type="image/svg+xml" href="../../../assets/img/fundoy-icon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../../../assets/css/styles.css" />
+  <script src="../../../assets/js/site-config.js"></script>
+  <script src="../../../assets/js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="../../../">
+        <img src="../../../assets/img/doyy-logo.svg" alt="doyy creative logo" />
+        <span>doyy creative</span>
+      </a>
+      <nav class="nav-links" data-nav-links aria-label="Main navigation">
+        <a href="../../../" data-en="Home" data-id="Beranda">Home</a>
+        <a href="../">Fundoy</a>
+        <a href="../privacy/" data-en="Privacy Policy" data-id="Kebijakan Privasi">Privacy Policy</a>
+        <a href="../terms/" data-en="Terms" data-id="Ketentuan">Terms</a>
+        <a href="./" aria-current="page" data-en="Data Deletion" data-id="Hapus Data">Data Deletion</a>
+      </nav>
+      <div class="nav-actions">
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn active" data-lang-btn="en">EN</button>
+          <button type="button" class="lang-btn" data-lang-btn="id">ID</button>
+        </div>
+        <button type="button" class="icon-btn" data-theme-toggle aria-label="Toggle color theme"></button>
+        <button type="button" class="icon-btn mobile-menu-btn" data-mobile-menu aria-expanded="false" aria-label="Toggle navigation menu">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="../../../">doyy creative</a>
+          <span>/</span>
+          <a href="../">Fundoy</a>
+          <span>/</span>
+          <span data-en="Data Deletion" data-id="Penghapusan Data">Data Deletion</span>
+        </nav>
+        <span class="badge badge-sky" data-en="User Data Controls" data-id="Kontrol Data Pengguna">User Data Controls</span>
+        <h1 data-en="Fundoy Account &amp; Data Deletion Guide" data-id="Panduan Penghapusan Akun &amp; Data Fundoy">Fundoy Account &amp; Data Deletion Guide</h1>
+        <p class="lead" data-en="Fundoy does not create a proprietary developer-hosted user account. Follow these steps to permanently erase local records, remove hidden Google Drive backups, revoke OAuth permissions, or request license metadata deletion." data-id="Fundoy tidak membuat akun terpusat di server developer. Ikuti langkah berikut untuk menghapus data lokal secara permanen, menghapus cadangan tersembunyi Google Drive, mencabut izin OAuth, atau meminta penghapusan metadata lisensi.">
+          Fundoy does not create a proprietary developer-hosted user account. Follow these steps to permanently erase local records, remove hidden Google Drive backups, revoke OAuth permissions, or request license metadata deletion.
+        </p>
+      </div>
+    </section>
+
+    <div class="container legal-layout">
+      <aside class="legal-toc" aria-label="Table of contents">
+        <h3 data-en="Deletion Steps" data-id="Langkah Penghapusan">Deletion Steps</h3>
+        <ul>
+          <li><a href="#local-data" data-en="1. Delete Local Device Data" data-id="1. Hapus Data Lokal Perangkat">1. Delete Local Device Data</a></li>
+          <li><a href="#google-drive-data" data-en="2. Delete Google Drive Backup" data-id="2. Hapus Backup Google Drive">2. Delete Google Drive Backup</a></li>
+          <li><a href="#revoke-oauth" data-en="3. Revoke Google Access" data-id="3. Cabut Akses Google">3. Revoke Google Access</a></li>
+          <li><a href="#license-data" data-en="4. License Metadata Request" data-id="4. Hapus Metadata Lisensi">4. License Metadata Request</a></li>
+        </ul>
+      </aside>
+
+      <article class="legal-article">
+        <h2 id="local-data" data-en="1. Delete Local Data on Your Device" data-id="1. Hapus Data Lokal di Perangkat Anda">1. Delete Local Data on Your Device</h2>
+        <div data-lang-block="en">
+          <p>All wallets, transactions, budgets, savings goals, recurring rules, and debts are stored locally on your device in SQLite. To permanently remove them:</p>
+          <ol>
+            <li>(Optional) Export a JSON or CSV copy in <strong>Fundoy → Settings</strong> if you want to keep a personal archive.</li>
+            <li>On Android: Open <strong>Settings → Apps → Fundoy → Storage &amp; cache → Clear storage</strong>, or uninstall Fundoy.</li>
+            <li>On iOS: Delete the <strong>Fundoy</strong> app from your Home Screen.</li>
+          </ol>
+          <p>This permanently deletes the local SQLite database and preferences immediately.</p>
+        </div>
+        <div data-lang-block="id">
+          <p>Seluruh dompet, transaksi, anggaran, target tabungan, tagihan rutin, dan utang/piutang disimpan secara lokal di perangkat Anda dalam SQLite. Untuk menghapusnya secara permanen:</p>
+          <ol>
+            <li>(Opsional) Ekspor salinan JSON atau CSV di <strong>Fundoy → Pengaturan</strong> jika Anda ingin menyimpan arsip pribadi.</li>
+            <li>Di Android: Buka <strong>Setelan → Aplikasi → Fundoy → Penyimpanan &amp; cache → Hapus penyimpanan</strong>, atau uninstall aplikasi Fundoy.</li>
+            <li>Di iOS: Hapus (uninstall) aplikasi <strong>Fundoy</strong> dari Layar Utama Anda.</li>
+          </ol>
+          <p>Langkah ini langsung menghapus seluruh database SQLite lokal dan preferensi secara permanen.</p>
+        </div>
+
+        <h2 id="google-drive-data" data-en="2. Delete Hidden Backup in Google Drive (appDataFolder)" data-id="2. Hapus Backup Tersembunyi di Google Drive (appDataFolder)">2. Delete Hidden Backup in Google Drive (appDataFolder)</h2>
+        <div data-lang-block="en">
+          <p>If you enabled Google Drive Sync, Fundoy stores a single file (<code>fundoy_finance_sync_v1.json</code>) in your Google Drive's hidden App Data folder. To permanently delete it:</p>
+          <ol>
+            <li>Open <a href="https://drive.google.com/" target="_blank" rel="noopener noreferrer">Google Drive</a> on a desktop browser and sign in to the same Google Account.</li>
+            <li>Click the <strong>Settings (gear icon) → Settings</strong> in the top-right corner.</li>
+            <li>Select <strong>Manage Apps</strong> in the left sidebar.</li>
+            <li>Find <strong>Fundoy</strong> in the list, click <strong>Options</strong>, and select <strong>Delete hidden app data</strong>.</li>
+          </ol>
+        </div>
+        <div data-lang-block="id">
+          <p>Jika Anda mengaktifkan Sinkronisasi Google Drive, Fundoy menyimpan satu file (<code>fundoy_finance_sync_v1.json</code>) di folder tersembunyi App Data Google Drive Anda. Untuk menghapusnya secara permanen:</p>
+          <ol>
+            <li>Buka <a href="https://drive.google.com/" target="_blank" rel="noopener noreferrer">Google Drive</a> melalui browser desktop dan masuk dengan akun Google yang sama.</li>
+            <li>Klik ikon <strong>Setelan (roda gigi) → Setelan</strong> di pojok kanan atas.</li>
+            <li>Pilih <strong>Kelola Aplikasi (Manage Apps)</strong> di menu sebelah kiri.</li>
+            <li>Cari <strong>Fundoy</strong> dalam daftar, klik <strong>Opsi</strong>, lalu pilih <strong>Hapus data aplikasi tersembunyi (Delete hidden app data)</strong>.</li>
+          </ol>
+        </div>
+
+        <h2 id="revoke-oauth" data-en="3. Revoke Fundoy's Google Account Permission" data-id="3. Cabut Izin Akun Google untuk Fundoy">3. Revoke Fundoy's Google Account Permission</h2>
+        <div data-lang-block="en">
+          <ol>
+            <li>Sign out inside <strong>Fundoy → Settings → Google Drive Sync</strong>.</li>
+            <li>Visit <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">Google Account Third-Party Connections</a>.</li>
+            <li>Select <strong>Fundoy</strong> and click <strong>Delete all connections you have with Fundoy</strong>.</li>
+          </ol>
+        </div>
+        <div data-lang-block="id">
+          <ol>
+            <li>Keluar (Sign Out) melalui <strong>Fundoy → Pengaturan → Sinkronisasi Google Drive</strong>.</li>
+            <li>Buka halaman <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">Koneksi Aplikasi Pihak Ketiga Akun Google</a>.</li>
+            <li>Pilih <strong>Fundoy</strong> dan klik <strong>Hapus semua koneksi yang Anda miliki dengan Fundoy</strong>.</li>
+          </ol>
+        </div>
+
+        <h2 id="license-data" data-en="4. Request Deletion of License Activation Metadata" data-id="4. Permintaan Penghapusan Metadata Aktivasi Lisensi">4. Request Deletion of License Activation Metadata</h2>
+        <div data-lang-block="en">
+          <p>If you activated a commercial Fundoy Pro license online and want us to remove your anonymous device activation record from our License Hub, email us at <a data-cfg-email="privacy" href="mailto:privacy@doyycreative.com">privacy@doyycreative.com</a> with the subject line <strong>"Fundoy Data Deletion Request"</strong> and include your license key (e.g. <code>FNDY-XXXX-XXXX-XXXX</code>).</p>
+          <div class="callout callout-accent">
+            <p class="callout-title">Processing Time</p>
+            <p>We verify and permanently erase requested license activation records within <strong>7 business days</strong> and send a confirmation reply. Note that deleting an active license binding will deactivate online verification for that license key.</p>
+          </div>
+        </div>
+        <div data-lang-block="id">
+          <p>Jika Anda mengaktifkan lisensi komersial Fundoy Pro secara online dan ingin kami menghapus catatan aktivasi perangkat anonim dari License Hub kami, kirim email ke <a data-cfg-email="privacy" href="mailto:privacy@doyycreative.com">privacy@doyycreative.com</a> dengan subjek <strong>"Permintaan Hapus Data Fundoy"</strong> dan sertakan kode lisensi Anda (mis. <code>FNDY-XXXX-XXXX-XXXX</code>).</p>
+          <div class="callout callout-accent">
+            <p class="callout-title">Waktu Pemrosesan</p>
+            <p>Kami akan memverifikasi dan menghapus secara permanen catatan aktivasi lisensi yang diminta dalam waktu maksimal <strong>7 hari kerja</strong> serta mengirimkan balasan konfirmasi. Perlu diperhatikan bahwa penghapusan catatan lisensi aktif akan menonaktifkan verifikasi online untuk kunci lisensi tersebut.</p>
+          </div>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="border-top: none; padding-top: 0;">
+        <span>&copy; <span data-cfg-year>2026</span> doyy creative · Fundoy.</span>
+        <div class="footer-legal-links">
+          <a href="../../../" data-en="doyy creative Home" data-id="Beranda doyy creative">doyy creative Home</a>
+          <a href="../" data-en="Fundoy Home" data-id="Halaman Fundoy">Fundoy Home</a>
+          <a href="../privacy/" data-en="Privacy Policy" data-id="Kebijakan Privasi">Privacy Policy</a>
+          <a href="../terms/" data-en="Terms of Service" data-id="Ketentuan Layanan">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

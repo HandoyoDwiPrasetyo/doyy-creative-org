@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <!-- Replace https://USERNAME.github.io/company-profile with your live GitHub Pages URL or custom domain -->
+  <url><loc>https://USERNAME.github.io/company-profile/</loc></url>
+  <url><loc>https://USERNAME.github.io/company-profile/apps/fundoy/</loc></url>
+  <url><loc>https://USERNAME.github.io/company-profile/apps/fundoy/privacy/</loc></url>
+  <url><loc>https://USERNAME.github.io/company-profile/apps/fundoy/terms/</loc></url>
+  <url><loc>https://USERNAME.github.io/company-profile/apps/fundoy/data-deletion/</loc></url>
+  <url><loc>https://USERNAME.github.io/company-profile/apps/barberpos/</loc></url>
+  <url><loc>https://USERNAME.github.io/company-profile/apps/barberpos/privacy/</loc></url>
+  <url><loc>https://USERNAME.github.io/company-profile/apps/barberpos/terms/</loc></url>
+  <url><loc>https://USERNAME.github.io/company-profile/privacy/</loc></url>
+  <url><loc>https://USERNAME.github.io/company-profile/terms/</loc></url>
+  <url><loc>https://USERNAME.github.io/company-profile/support/</loc></url>
+</urlset>

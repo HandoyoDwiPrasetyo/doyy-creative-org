@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BarberPOS — Offline-First Barbershop Cashier App by doyy creative</title>
+  <meta name="description" content="BarberPOS by doyy creative is an offline-first Barbershop Point of Sale (POS) mobile app for Android &amp; iOS featuring a 6-tier flexible commission engine, shift blind closing, static QRIS, and Bluetooth thermal receipts." />
+  <link rel="icon" type="image/svg+xml" href="../../assets/img/barberpos-icon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../../assets/css/styles.css" />
+  <script src="../../assets/js/site-config.js"></script>
+  <script src="../../assets/js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="../../">
+        <img src="../../assets/img/doyy-logo.svg" alt="doyy creative logo" />
+        <span>doyy creative</span>
+      </a>
+      <nav class="nav-links" data-nav-links aria-label="Main navigation">
+        <a href="../../" data-en="Home" data-id="Beranda">Home</a>
+        <a href="../fundoy/">Fundoy</a>
+        <a href="./" aria-current="page">BarberPOS</a>
+        <a href="./privacy/" data-en="BarberPOS Privacy" data-id="Privasi BarberPOS">BarberPOS Privacy</a>
+        <a href="../../support/" data-en="Support" data-id="Bantuan">Support</a>
+      </nav>
+      <div class="nav-actions">
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn active" data-lang-btn="en">EN</button>
+          <button type="button" class="lang-btn" data-lang-btn="id">ID</button>
+        </div>
+        <button type="button" class="icon-btn" data-theme-toggle aria-label="Toggle color theme"></button>
+        <button type="button" class="icon-btn mobile-menu-btn" data-mobile-menu aria-expanded="false" aria-label="Toggle navigation menu">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="../../">doyy creative</a>
+          <span>/</span>
+          <span>BarberPOS</span>
+        </nav>
+
+        <div class="app-identity" style="margin-bottom: 18px;">
+          <img class="app-icon" src="../../assets/img/barberpos-icon.svg" alt="BarberPOS app icon" />
+          <div>
+            <span class="badge badge-amber" data-en="Business POS · Android &amp; iOS" data-id="Kasir Bisnis · Android &amp; iOS">Business POS · Android &amp; iOS</span>
+            <div style="margin-top: 6px; font-size: 0.84rem; color: var(--text-muted);" data-en="100% Offline-First · Local SQLite (Drift)" data-id="100% Offline-First · SQLite Lokal (Drift)">100% Offline-First · Local SQLite (Drift)</div>
+          </div>
+        </div>
+
+        <h1 data-en="Built for fast, accurate barbershop operations." data-id="Dirancang untuk operasional barbershop yang cepat dan akurat.">Built for fast, accurate barbershop operations.</h1>
+        <p class="lead" data-en="BarberPOS by doyy creative runs 100% offline with adaptive phone &amp; tablet checkout, a 6-tier flexible barber commission engine, blind shift closing, static QRIS payments, and thermal Bluetooth or WhatsApp digital receipts." data-id="BarberPOS dari doyy creative berjalan 100% offline dengan layar kasir adaptif HP &amp; tablet, mesin komisi kapster fleksibel 6 tingkat, blind closing shift, pembayaran QRIS statis, serta struk thermal Bluetooth dan WhatsApp.">
+          BarberPOS by doyy creative runs 100% offline with adaptive phone &amp; tablet checkout, a 6-tier flexible barber commission engine, blind shift closing, static QRIS payments, and thermal Bluetooth or WhatsApp digital receipts.
+        </p>
+
+        <div style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px;">
+          <a class="btn btn-primary" data-cfg-wa data-cfg-wa-msg="Halo doyy creative, saya tertarik dengan BarberPOS untuk barbershop saya." href="https://wa.me/6281200000000" target="_blank" rel="noopener noreferrer" data-en="Inquire About BarberPOS" data-id="Tanya Tentang BarberPOS">Inquire About BarberPOS</a>
+          <a class="btn btn-secondary" href="./privacy/" data-en="Privacy Policy" data-id="Kebijakan Privasi">Privacy Policy</a>
+          <a class="btn btn-ghost" href="./terms/" data-en="Terms of Service" data-id="Ketentuan Layanan">Terms of Service</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="bento-grid">
+          <div class="card col-4">
+            <div class="card-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+            </div>
+            <h3 data-en="Adaptive Phone &amp; Tablet POS" data-id="Kasir Adaptif HP &amp; Tablet">Adaptive Phone &amp; Tablet POS</h3>
+            <p data-en="Sell haircut services and retail grooming products in one cart, assign a specific barber per item, and check out via Cash, Static QRIS, or Bank Transfer—no login required in local mode." data-id="Layani jasa potong rambut dan produk retail dalam satu keranjang, tugaskan kapster per item, dan selesaikan pembayaran Tunai, QRIS Statis, atau Transfer—tanpa wajib login di mode lokal.">
+              Sell haircut services and retail grooming products in one cart, assign a specific barber per item, and check out via Cash, Static QRIS, or Bank Transfer—no login required in local mode.
+            </p>
+          </div>
+
+          <div class="card col-4">
+            <div class="card-icon amber">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+            </div>
+            <h3 data-en="Flexible 6-Tier Commission Engine" data-id="Mesin Komisi Kapster 6 Tingkat">Flexible 6-Tier Commission Engine</h3>
+            <p data-en="Supports percentage (%) and flat Rp rates, Junior/Senior/Master tiers, Gross vs Net calculation, base salary + tiered bonuses, cash advance (kasbon) deductions, and permanent transaction snapshots." data-id="Mendukung persentase (%) dan nominal tetap (Rp), level Junior/Senior/Master, basis Gross vs Net, gaji pokok + bonus target bertingkat, potongan kasbon, dan snapshot permanen per transaksi.">
+              Supports percentage (%) and flat Rp rates, Junior/Senior/Master tiers, Gross vs Net calculation, base salary + tiered bonuses, cash advance (kasbon) deductions, and permanent transaction snapshots.
+            </p>
+          </div>
+
+          <div class="card col-4">
+            <div class="card-icon emerald">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+            </div>
+            <h3 data-en="Shift Control, Void &amp; Receipts" data-id="Kontrol Shift, Void &amp; Struk Digital">Shift Control, Void &amp; Receipts</h3>
+            <p data-en="Open and close cashier shifts with Blind Closing, log operational expenses, void transactions with automatic stock &amp; commission reversal, print via Bluetooth thermal printer, or share PDF receipts to WhatsApp." data-id="Buka/tutup shift dengan Blind Closing, catat biaya operasional, Void transaksi yang otomatis mengembalikan stok &amp; membatalkan komisi, cetak struk thermal Bluetooth, atau bagikan via WhatsApp.">
+              Open and close cashier shifts with Blind Closing, log operational expenses, void transactions with automatic stock &amp; commission reversal, print via Bluetooth thermal printer, or share PDF receipts to WhatsApp.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-tight">
+      <div class="container">
+        <div class="card card-muted">
+          <h2 style="font-size: 1.45rem; margin-bottom: 10px;" data-en="Flexible Business Licensing (SaaS or Perpetual)" data-id="Pilihan Lisensi Bisnis Fleksibel (Sewa atau Beli Putus)">Flexible Business Licensing (SaaS or Perpetual)</h2>
+          <p style="color: var(--text-secondary); margin: 0 0 18px;" data-en="Whether you run a single neighborhood barbershop or multiple outlets, BarberPOS supports local offline ownership with optional opt-in sync and transparent SaaS or one-time perpetual licensing." data-id="Baik untuk satu outlet barbershop maupun beberapa cabang, BarberPOS mendukung kepemilikan data offline dengan opt-in sync gratis serta pilihan lisensi sewa (SaaS) maupun beli putus (perpetual).">
+            Whether you run a single neighborhood barbershop or multiple outlets, BarberPOS supports local offline ownership with optional opt-in sync and transparent SaaS or one-time perpetual licensing.
+          </p>
+          <div style="display: flex; flex-wrap: wrap; gap: 10px;">
+            <a class="btn btn-primary btn-sm" href="./privacy/" data-en="BarberPOS Privacy Policy" data-id="Kebijakan Privasi BarberPOS">BarberPOS Privacy Policy</a>
+            <a class="btn btn-secondary btn-sm" href="./terms/" data-en="BarberPOS Terms" data-id="Ketentuan BarberPOS">BarberPOS Terms</a>
+            <a class="btn btn-secondary btn-sm" href="../../support/" data-en="Contact Sales &amp; Support" data-id="Hubungi Sales &amp; Bantuan">Contact Sales &amp; Support</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="border-top: none; padding-top: 0;">
+        <span>&copy; <span data-cfg-year>2026</span> doyy creative · BarberPOS.</span>
+        <div class="footer-legal-links">
+          <a href="../../" data-en="doyy creative Home" data-id="Beranda doyy creative">doyy creative Home</a>
+          <a href="./privacy/" data-en="Privacy Policy" data-id="Kebijakan Privasi">Privacy Policy</a>
+          <a href="./terms/" data-en="Terms of Service" data-id="Ketentuan Layanan">Terms of Service</a>
+          <a href="../../support/" data-en="Support" data-id="Bantuan">Support</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

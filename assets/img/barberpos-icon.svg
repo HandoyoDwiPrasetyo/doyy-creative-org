@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="barberGrad" x1="6" y1="6" x2="58" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#334155"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="16" fill="url(#barberGrad)"/>
+  <rect x="16" y="17" width="32" height="22" rx="5" stroke="#F8FAFC" stroke-width="3"/>
+  <path d="M22 25H34M22 31H29" stroke="#F59E0B" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="40" cy="28" r="3" fill="#10B981"/>
+  <path d="M20 46H44" stroke="#94A3B8" stroke-width="3.2" stroke-linecap="round"/>
+</svg>
